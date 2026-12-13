@@ -1,0 +1,41 @@
+# complaint_system
+Software Quality Assurance project for a Telecom Customer Complaint Management System.
+
+# Telecom Customer Complaint Management System
+
+# Store customer complaints
+complaints = [
+    {"customer": "Customer 1", "issue": "Internet disconnected",
+     "severity": "critical"},
+
+    {"customer": "Customer 2", "issue": "Slow internet",
+     "severity": "medium"},
+
+    {"customer": "Customer 3", "issue": "General enquiry",
+     "severity": "low"},
+
+    {"customer": "Customer 4", "issue": "Network unavailable",
+     "severity": "critical"}
+]
+
+print("TELECOM CUSTOMER COMPLAINT SYSTEM")
+print("---------------------------------")
+
+# Process each complaint
+for complaint in complaints:
+    severity = complaint["severity"]
+
+    if severity == "critical":
+        priority = "HIGH"
+    elif severity == "medium":
+        priority = "MEDIUM"
+    else:
+        priority = "LOW"
+
+    print("Customer:", complaint["customer"])
+    print("Issue:", complaint["issue"])
+    print("Severity:", severity)
+    print("Assigned Priority:", priority)
+    print("---------------------------------")
+
+print("All complaints have been processed.")
